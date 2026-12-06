@@ -1,0 +1,19 @@
+{
+  "name": "Escoliose na Infância e na Adolescência",
+  "short_name": "Escoliose",
+  "description": "70 protocolos de reabilitação para fisioterapeutas.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#10264a",
+  "lang": "pt-PT",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
